@@ -26,6 +26,12 @@ class Calculation:
     def percentage(self, total_marks):
         return (self.num / total_marks) * 100
 
+    def power(self, exponent):
+        return self.num ** exponent
+
+    def square_root(self):
+        return sqrt(self.num)
+
 
 class Circle:
 
